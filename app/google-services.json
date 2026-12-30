@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "909762836588",
+    "project_id": "mechmate-573a8",
+    "storage_bucket": "mechmate-573a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909762836588:android:11801df53254388bb4c049",
+        "android_client_info": {
+          "package_name": "com.ict602.mechmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3F2UsRsch9rvV2cnPYWX3FQ5Y7_xsOSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909762836588:android:f6392f9efdec3e68b4c049",
+        "android_client_info": {
+          "package_name": "com.ict602project.mechmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3F2UsRsch9rvV2cnPYWX3FQ5Y7_xsOSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
